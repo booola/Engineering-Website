@@ -2,7 +2,8 @@ R2026b System Requirements for Linux
 [View Previous Releases](https://www.mathworks.com/support/requirements/previous-releases.html)
 #### Other Platforms: [Windows](https://www.mathworks.com/support/requirements/matlab-system-requirements.html) | [Mac](https://www.mathworks.com/support/requirements/matlab-mac.html)
 * * *
-### Distribution Ubuntu 24.04 LTS
+### Distribution Ubuntu 26.04 LTS
+Ubuntu 24.04 LTS
 Ubuntu 22.04 LTS
 Debian 13
 Debian 12
@@ -29,4 +30,4 @@ MathWorks follows the vendors’ lifecycle guidance to determine which minor ver
 MATLAB and Simulink are validated on standard installations of the distributions listed on this page. “Minimal” or “core” installations of Linux may lack the necessary software packages required to install and run MATLAB and Simulink. Information about [which packages are required to run MATLAB](https://www.mathworks.com/matlabcentral/answers/2018166) is available on MATLAB Answers.
 ### Products Not Available for Linux
 * Spreadsheet Link
-![Image 2: MathWorks](https://www.mathworks.com/etc.clientlibs/mathworks/clientlibs/customer-ui/templates/common/resources/images/mathworks-logo.20260923201132813.svg)![Image 3: MathWorks](https://www.mathworks.com/etc.clientlibs/mathworks/clientlibs/customer-ui/templates/common/resources/images/mathworks-logo-rev.20260923201132813.svg)
+![Image 2: MathWorks](https://www.mathworks.com/etc.clientlibs/mathworks/clientlibs/customer-ui/templates/common/resources/images/mathworks-logo.20261010011201637.svg)![Image 3: MathWorks](https://www.mathworks.com/etc.clientlibs/mathworks/clientlibs/customer-ui/templates/common/resources/images/mathworks-logo-rev.20261010011201637.svg)

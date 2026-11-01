@@ -1,0 +1,44 @@
+Revit 2026 Minimum: Entry-Level Configuration
+| ---
+| **Operating System *** | 64-bit Microsoft® Windows 10 v1809 or later or Windows 11. See Autodesk's[Product Support Lifecycle](https://www.autodesk.com/support/account/manage/versions/support-lifecycle) for support information.
+| **CPU Type** | Intel® or AMD® processor with 2 GHZ or higher base core clock speed. Highest single core base clock speed (GHz) is recommended Autodesk® Revit® software products will use multiple cores for many tasks.
+| **Memory** | 16-GB RAM * Usually sufficient for a typical editing session for a single model up to approximately 300 MB on disk. This estimate is based on internal testing and customer reports. Individual models will vary in their use of computer resources and performance characteristics. * Models created in previous versions of Revit software products may require more available memory for the one-time upgrade process.
+| **Video Display Resolutions** | **Minimum:** 1280 x 1024 with true color **Maximum:** UltraHigh (4k) Definition Monitor
+| **Video Adapter** | Display adapter capable of 24-bit color, DirectX® 11 capable graphics card with Shader Model 5. Graphics card with minimum of 4GB of video memory recommended.
+| **Disk Space** | 30 GB disk space for installation. 100 GB of free disk space for temp files recommended.
+| **Pointing Device** | MS-Mouse compliant device
+| **.NET Platform** | .NET 8 **Note:** For versions 2026.5 and later, .NET Framework Version 10 is required.
+| **Browser** | Chrome, Edge, or Firefox
+| **Desktop Connector Version** | When using Desktop connector for Collaboration workflows - Revit 2026 requires Desktop Connector version 16.x or later. Version 15.8 or earlier is not supported for Revit 2026. Revit 2024 or earlier is compatible with Desktop Connector version 16.x.
+| **Connectivity** | Internet connection for license registration and prerequisite component download.
+| **Accelerated Graphics Tech Preview** | Not recommended with the entry-level configuration.
+[Return to Top](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/System-requirements-for-Revit-2026-products.html#returntop)
+| Revit® 2026 Value: Balanced price and performance
+| ---
+| **Operating System ¹** | 64-bit Microsoft® Windows 10 v1809 or later or Windows 11. See Autodesk's [Product Support Lifecycle](https://www.autodesk.com/support/account/manage/versions/support-lifecycle) for support information.
+| **CPU Type** | Intel® or AMD® processor with 2 GHZ or higher base core clock speed. Highest single core base clock speed (GHz) is recommended Autodesk® Revit® software products will use multiple cores for many tasks.
+| **Memory** | 32 GB RAM or higher * Usually sufficient for a typical editing session for a single model up to approximately 600 MB on disk. This estimate is based on internal testing and customer reports. Individual models will vary in their use of computer resources and performance characteristics. * Models created in previous versions of Revit software products may require more available memory for the one-time upgrade process.
+| **Video Display Resolutions** | **Minimum:** 1680 x 1050 with true color **Maximum:** Ultra-High (4k) Definition Monitor
+| **Video Adapter** | Display adapter capable of 24-bit color and DirectX® 11 capable graphics card with Shader Model 5. Graphics card with 6GB of video memory. Accelerated Graphics Tech Preview: Graphics card with 8GB or more of video memory recommended.
+| **Disk Space** | 30 GB disk space for installation. 100 GB of free disk space for temp files recommended.
+| **Pointing Device** | MS-Mouse compliant device
+| **.NET Platform** | .NET 8 **Note:** For versions 2026.5 and later, .NET Framework Version 10 is required.
+| **Browser** | Chrome, Edge, or Firefox
+| **Desktop Connector Version** | When using Desktop connector for Collaboration workflows - Revit 2026 requires Desktop Connector version 16.x or later. Version 15.8 or earlier is not supported for Revit 2026. Revit 2024 or earlier is compatible with Desktop Connector version 16.x.
+| **Connectivity** | Internet connection for license registration and prerequisite component download
+[Return to Top](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/System-requirements-for-Revit-2026-products.html#returntop)
+| Revit® 2026 Performance: Large, complex models
+| ---
+| **Operating System *** | 64-bit Microsoft® Windows 10 v1809 or later or Windows 11. See Autodesk's [Product Support Lifecycle](https://www.autodesk.com/support/account/manage/versions/support-lifecycle) for support information.
+| **CPU Type** | Intel® or AMD® processor with 2 GHZ or higher base core clock speed. Highest single core base clock speed (GHz) is recommended Autodesk® Revit® software products will use multiple cores for many tasks.
+| **Memory** | 64 GB RAM or higher * Usually sufficient for a typical editing session for a single model up to approximately 1 GB on disk. This estimate is based on internal testing and customer reports. Individual models will vary in their use of computer resources and performance characteristics. * Models created in previous versions of Revit software products may require more available memory for the one-time upgrade process.
+| **Video Display Resolutions** | **Minimum:** 1920 x 1200 with true color **Maximum:** UltraHigh (4k) Definition Monitor
+| **Video Adapter** | Display adapter capable of 24-bit color and DirectX® 11 capable graphics card with Shader Model 5. Graphics card with 8GB of video memory. Accelerated Graphics Tech Preview: Graphics card with 8 GB or more of video memory recommended.
+| **Disk Space** | 30 GB disk space for installation. 100 GB of free disk space for temp files recommended.
+| **Pointing Device** | MS-Mouse compliant device
+| **.NET Platform** | .NET 8 **Note:** For versions 2026.5 and later, .NET Framework Version 10 is required.
+| **Browser** | Chrome, Edge, or Firefox
+| **Desktop Connector Version** | When using Desktop connector for Collaboration workflows - Revit 2026 requires Desktop Connector version 16.x or later. Version 15.8 or earlier is not supported for Revit 2026. Revit 2024 or earlier is compatible with Desktop Connector version 16.x.
+| **Connectivity** | Internet connection for license registration and prerequisite component download
+[Return to Top](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/System-requirements-for-Revit-2026-products.html#returntop)
+|
