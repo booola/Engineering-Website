@@ -41,4 +41,4 @@ GPU acceleration with Parallel Computing Toolbox is [not available on macOS](htt
 * STM32 Microcontroller Blockset
 * Vehicle Network Toolbox
 * Vision HDL Toolbox
-![Image 2: MathWorks](https://www.mathworks.com/etc.clientlibs/mathworks/clientlibs/customer-ui/templates/common/resources/images/mathworks-logo.20261010011201637.svg)![Image 3: MathWorks](https://www.mathworks.com/etc.clientlibs/mathworks/clientlibs/customer-ui/templates/common/resources/images/mathworks-logo-rev.20261010011201637.svg)
+![Image 2: MathWorks](https://www.mathworks.com/etc.clientlibs/mathworks/clientlibs/customer-ui/templates/common/resources/images/mathworks-logo.20261105155148267.svg)![Image 3: MathWorks](https://www.mathworks.com/etc.clientlibs/mathworks/clientlibs/customer-ui/templates/common/resources/images/mathworks-logo-rev.20261105155148267.svg)

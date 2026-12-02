@@ -204,7 +204,7 @@
       "version": "Current release",
       "vendor": "Autodesk",
       "lastUpdated": "2026-09-29",
-      "lastChecked": "2026-09-30",
+      "lastChecked": "2026-12-02",
       "links": [
         {
           "label": "All platforms",
@@ -368,7 +368,7 @@
       "optional": true,
       "optionalNote": "Revit is available on the engineering lab PCs. Check these requirements only if you plan to install and run Revit on your own computer.",
       "lastUpdated": "2026-10-01",
-      "lastChecked": "2026-11-01",
+      "lastChecked": "2026-12-02",
       "links": [
         {
           "label": "Revit 2026",
@@ -461,7 +461,7 @@
       "version": "Current release",
       "vendor": "Bambu Lab",
       "lastUpdated": "2026-09-29",
-      "lastChecked": "2026-10-01",
+      "lastChecked": "2026-12-02",
       "links": [
         {
           "label": "Download page",
